@@ -1,0 +1,40 @@
+{
+  "schema_version": 2,
+  "id": "03-sub-two-line",
+  "title": "同族双行对白",
+  "source_recipe": "huazi-animation-media-library/底部字幕/03-sub-two-line/recipe.json",
+  "source_license": "CC0-1.0 for original overlay; font licenses remain separate",
+  "source_motion": "上行先入，下行强调色后入",
+  "adaptation_notice": "source_motion is provenance only. Execute adapted fields from this locked copy. Do not execute frozen neutralized recipes that still fade_in. No source media or font binaries bundled.",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "status": "locked_default",
+  "adapted": {
+    "role": "caption",
+    "motion": "hard_cut",
+    "layout_token": "caption_rect",
+    "font_family": "Noto Sans SC",
+    "font_size_px": 58,
+    "text": "替换为本项目已核实的文本",
+    "fade_ms": 0,
+    "duration_sec": 2,
+    "max_lines": 2,
+    "overshoot": false,
+    "loop": false,
+    "capsule": false,
+    "flashing_border": false,
+    "use_requires": "Use actual speech timing, verified claims and the current safe area; transitions remain opt-in.",
+    "bounce": false,
+    "pulse": false,
+    "rebound": false,
+    "font_weight": "Bold"
+  },
+  "bundled_media": [],
+  "lock_date": "2026-11-28",
+  "usage_status": "enabled",
+  "module": "默认口播 / 品质背书 口播字幕（确需两行时）",
+  "lock_note": "硬切，不淡入。上行/下行可有强调色，但进出仍是硬切。"
+}

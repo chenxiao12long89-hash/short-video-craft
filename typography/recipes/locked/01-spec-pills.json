@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "id": "01-spec-pills",
+  "title": "无胶囊参数行",
+  "source_recipe": "huazi-animation-media-library/参数条/01-spec-pills/recipe.json",
+  "source_license": "CC0-1.0 for original overlay; font licenses remain separate",
+  "source_motion": "三枚胶囊从左错落入场。这是通用胶囊，不是旧蓝黄包装。",
+  "adaptation_notice": "source_motion is provenance only. Execute adapted fields from this locked copy. Do not execute frozen neutralized recipes that still fade_in. No source media or font binaries bundled.",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "status": "needs_user_nod",
+  "adapted": {
+    "role": "annotation",
+    "motion": "static",
+    "layout_token": "safe_rect; measure subject and label bounds per shot",
+    "font_family": "Noto Sans SC",
+    "font_size_px": 40,
+    "text": "替换为本项目已核实的文本",
+    "fade_ms": 0,
+    "duration_sec": 2,
+    "max_lines": 1,
+    "overshoot": false,
+    "loop": false,
+    "capsule": false,
+    "flashing_border": false,
+    "use_requires": "Use actual speech timing, verified claims and the current safe area; transitions remain opt-in.",
+    "bounce": false,
+    "pulse": false,
+    "rebound": false
+  },
+  "bundled_media": [],
+  "lock_date": "2026-11-28",
+  "usage_status": "needs_user_nod",
+  "module": "未准入。源形态胶囊禁用；本地无圆角改编版须用户点头后才能进参数讲解",
+  "lock_note": "先不要当生产默认。"
+}

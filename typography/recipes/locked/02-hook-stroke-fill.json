@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "id": "02-hook-stroke-fill",
+  "title": "标题轮廓填色",
+  "source_recipe": "huazi-animation-media-library/开场花字/02-hook-stroke-fill/recipe.json",
+  "source_license": "CC0-1.0 for original overlay; font licenses remain separate",
+  "source_motion": "先出描边，再填实心",
+  "adaptation_notice": "source_motion is provenance only. Execute adapted fields from this locked copy. Do not execute frozen neutralized recipes that still fade_in. No source media or font binaries bundled.",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "status": "locked_default",
+  "adapted": {
+    "role": "title",
+    "motion": "outline_then_fill_once",
+    "layout_token": "title_rect",
+    "font_family": "Smiley Sans 或 Glow Sans SC，同屏只选一款；无短标题时可用 Noto Sans SC",
+    "font_size_px": 88,
+    "text": "替换为本项目已核实的文本",
+    "fade_ms": 0,
+    "duration_sec": 2,
+    "max_lines": 2,
+    "overshoot": false,
+    "loop": false,
+    "capsule": false,
+    "flashing_border": false,
+    "use_requires": "Use actual speech timing, verified claims and the current safe area; transitions remain opt-in.",
+    "bounce": false,
+    "pulse": false,
+    "rebound": false
+  },
+  "bundled_media": [],
+  "lock_date": "2026-11-28",
+  "usage_status": "enabled",
+  "module": "默认口播 / 可选模块：前三秒强钩子；品质背书开场改为衬线标题",
+  "lock_note": "先描边再填实，只走一次；第 0 帧满尺寸可读。禁止过冲、弹跳、淡入。品质背书把标题字换成文津宋体。"
+}

@@ -1,0 +1,14 @@
+# 本库禁止纳入字体二进制和对照媒体
+*.ttf
+*.otf
+*.ttc
+*.woff
+*.woff2
+*.eot
+*.mov
+*.mp4
+*.mkv
+*.wav
+*.mp3
+.DS_Store
+Thumbs.db

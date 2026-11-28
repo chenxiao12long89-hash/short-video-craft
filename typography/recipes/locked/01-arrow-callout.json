@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "id": "01-arrow-callout",
+  "title": "单箭头标注",
+  "source_recipe": "huazi-animation-media-library/标注箭头/01-arrow-callout/recipe.json",
+  "source_license": "CC0-1.0 for original overlay; font licenses remain separate",
+  "source_motion": "箭头延长再出字",
+  "adaptation_notice": "source_motion is provenance only. Execute adapted fields from this locked copy. Do not execute frozen neutralized recipes that still fade_in. No source media or font binaries bundled.",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "status": "locked_default",
+  "adapted": {
+    "role": "callout",
+    "motion": "draw_once",
+    "layout_token": "safe_rect; measure subject and label bounds per shot",
+    "font_family": "Noto Sans SC",
+    "font_size_px": 40,
+    "text": "替换为本项目已核实的文本",
+    "fade_ms": 0,
+    "duration_sec": 2,
+    "max_lines": 2,
+    "overshoot": false,
+    "loop": false,
+    "capsule": false,
+    "flashing_border": false,
+    "use_requires": "Use actual speech timing, verified claims and the current safe area; transitions remain opt-in.",
+    "bounce": false,
+    "pulse": false,
+    "rebound": false
+  },
+  "bundled_media": [],
+  "lock_date": "2026-11-28",
+  "usage_status": "enabled",
+  "module": "默认口播 / 参数讲解部位标注",
+  "lock_note": "箭头延长再出字，只画一次，不循环。"
+}

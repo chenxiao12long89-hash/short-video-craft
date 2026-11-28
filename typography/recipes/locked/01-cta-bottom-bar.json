@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "id": "01-cta-bottom-bar",
+  "title": "通用收束句",
+  "source_recipe": "huazi-animation-media-library/行动条/01-cta-bottom-bar/recipe.json",
+  "source_license": "CC0-1.0 for original overlay; font licenses remain separate",
+  "source_motion": "从画面外向上滑入。可叠在字幕之上或替换字幕，不要和字幕抢行。",
+  "adaptation_notice": "source_motion is provenance only. Execute adapted fields from this locked copy. Do not execute frozen neutralized recipes that still fade_in. No source media or font binaries bundled.",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "status": "locked_default",
+  "adapted": {
+    "role": "caption",
+    "motion": "smooth_slide_or_scale",
+    "layout_token": "caption_rect",
+    "font_family": "Noto Sans SC",
+    "font_size_px": 58,
+    "text": "替换为已确认的直播间导流占位，禁止小黄车/左下角下单/购物车/全网低价/全网第一/千万别买/手慢无",
+    "fade_ms": 0,
+    "duration_sec": 2,
+    "max_lines": 2,
+    "overshoot": false,
+    "loop": false,
+    "capsule": false,
+    "flashing_border": false,
+    "use_requires": "Use actual speech timing, verified claims and the current safe area; transitions remain opt-in.",
+    "bounce": false,
+    "pulse": false,
+    "rebound": false,
+    "in_frames": [
+      8,
+      10
+    ],
+    "in_ms": [
+      267,
+      333
+    ],
+    "easing": "damped"
+  },
+  "bundled_media": [],
+  "lock_date": "2026-11-28",
+  "usage_status": "enabled",
+  "module": "默认口播 / 品质背书 行动条（唯一允许的行动条）",
+  "lock_note": "8–10 帧（30fps，约 267–333ms）上滑或缩放，带阻尼，不要回弹，不要淡入。只写直播间导流占位，不写小黄车/下单/购物车等禁词。"
+}
