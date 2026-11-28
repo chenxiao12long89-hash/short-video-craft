@@ -2,7 +2,7 @@
 
 准备时间：2026-11-28，Asia/Shanghai。未改冻结的 81 个本地初稿，未打包字体和样片，未写入 zte-u15l-qianchuan-live。
 
-文件数：40
+文件数：41
 
 | SHA256 | 字节 | 路径 |
 |---|---:|---|
@@ -10,6 +10,7 @@
 | `f7f19a307d76a93c4d328e79698b1bbaded9d3f08ffa58a90184d3932b90f0b8` | 1746 | `README.md` |
 | `f9e42de82a3a94555b55d9d6cc87cf89786122782e71a83853a543cb78d095a9` | 14354 | `docs/2026-11-28-三套风格册落地套路.md` |
 | `48c17d4a35fdbf9721a2f4ccc917a26fbfde2bb17a19dd218118f3bf8efe871e` | 17376 | `docs/2026-11-28-用法与风格册锁定.md` |
+| `036eda3bf7998c16c9bd275eb722ee715d8a4361335ee21645828644934d7a77` | 8647 | `docs/2026-11-28-花字手法库目录.md` |
 | `4a573fb8c40f8f00cc9d0d4e5959f6dfd57b81347fdec4ee8bcfad8bbe802cf1` | 2847 | `fonts/README.md` |
 | `2452391751c6d91110bdb8fbb08190f03dd4c3178ab1888833cb9107bde01c92` | 2261 | `fonts/VENDOR.md` |
 | `fd66c864efc37252a4c89a1bed61313d6d2bab4bfa6d82f565ea518e6cf1ed13` | 219 | `licenses/README.md` |
